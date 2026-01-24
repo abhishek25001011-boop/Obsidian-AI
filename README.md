@@ -1,7 +1,6 @@
 # Aletheia
 
 Aletheia is a project that combines frontend and backend code to build a full-stack application.  
-*(Add a short description here about what your project does — e.g., “A web app for …”)*
 
 ## 🧠 Features
 - Full-stack JavaScript application
