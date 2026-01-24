@@ -19,7 +19,7 @@ Make sure you have the following installed:
 
 ```bash
 # Clone the repo
-git clone https://github.com/Ayushkumar242004/Aletheia.git
+git clone https://github.com/Aryancode15/Aletheia.git
 cd Aletheia
 
 # Install dependencies
