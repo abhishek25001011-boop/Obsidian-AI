@@ -1,1 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "Aletheia - Phishing Guard",
+  "version": "2.0",
+  "permissions": ["activeTab"],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*",
+    "file:///*"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*", "file:///*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
 
