@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Aletheia - Phishing Guard",
+  "name": "Obsidian AI",
   "version": "2.0",
   "permissions": ["activeTab"],
   "host_permissions": [

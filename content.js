@@ -1,4 +1,4 @@
-console.log("Aletheia Phishing Guard loaded");
+console.log("Obsidian AI Initialized");
 
 async function scanPage(sendResponse) {
   const text = document.body.innerText.slice(0, 3000);

@@ -1,26 +1,19 @@
-# Aletheia
+# Obsidian AI
 
-Aletheia is a project that combines frontend and backend code to build a full-stack application.  
+Obsidian AI is an AI-powered phishing detection system designed to identify malicious URLs and suspicious web activities in real time. The project combines browser-based analysis with intelligent threat detection techniques to help users browse the internet more securely.
 
-## 🧠 Features
-- Full-stack JavaScript application
-- Backend API server
-- Browser extension frontend
-- Modular, easy to extend
+## Features
+- Real-time phishing URL detection
+- Browser extension support
+- Intelligent threat analysis
+- User-friendly interface
+- Enhanced web security awareness
 
-## 🚀 Getting Started
+## Technologies Used
+- Python
+- JavaScript
+- HTML
+- Chrome Extension APIs
 
-### 🔧 Prerequisites
-Make sure you have the following installed:
-- Node.js
-- npm (or yarn)
-
-### 🛠️ Install
-
-```bash
-# Clone the repo
-git clone https://github.com/Aryancode15/Aletheia.git
-cd Aletheia
-
-# Install dependencies
-npm install
+## Developed By
+Abhishek Kumar
